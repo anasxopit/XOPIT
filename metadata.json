@@ -1,0 +1,7 @@
+{
+  "name": "TrapMaster AI Analyst",
+  "description": "Professional audio analysis for trap producers. Upload loops to get BPM, key, and AI-generated text-to-music prompts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
